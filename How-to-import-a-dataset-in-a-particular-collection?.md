@@ -11,4 +11,4 @@ To import a dataset you, first at all, must be sure that all the fields are in c
 > mongoimport --type YOUR_FILE_TYPE --file YOUR_FILE_NAME --db YOUR_DESTINATION_DB --collection YOUR_DESTINATION_COLLECTION --headerline 
 
 For deeper knowledge of how to import different types of dataset (CSV, TSV, JSON), please refer to:
-https://docs.mongodb.com/manual/search/?query=mongoimport
+https://docs.mongodb.com/manual/reference/program/mongoimport/
