@@ -12,6 +12,8 @@ For this, we need to take knowledge of some things:
 
 * How to create databases, collections, schemas, dataValidationModels, indexes in mongoDB?
 
+* How to use the API? How to test the responses from mongoDB?
+
 * Considerations for further developments.
 
 
